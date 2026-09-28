@@ -1,23 +1,41 @@
 - authors:
-  - name: 
-    last-name: 
-  - name: 
-    last-name: 
-  - name: 
-    last-name: 
-  - name: 
-    last-name: 
   - name:
-    last-name: 
-  - name:  
-    last-name: 
+    last-name:
+  - name:
+    last-name:
+  - name:
+    last-name:
+  - name:
+    last-name:
+  - name:
+    last-name:
+  - name:
+    last-name:
   highlight-author:
     name: Shang-Wei
     last-name: Lin
-  title: 
-  venue: 
-  publish-detail: 
-  year: 
+  title:
+  venue:
+  publish-detail:
+  year:
+  remark: (accepted for publication)
+
+- authors:
+  - name: Lei-Han
+    last-name: Yao
+  - name: Yu-Chung
+    last-name: Chen
+  - name: Yean-Ru
+    last-name: Chen
+  - name: Shang-Wei
+    last-name: Lin
+  highlight-author:
+    name: Shang-Wei
+    last-name: Lin
+  title: A Resource-Efficient Quantum Circuit for Fixed-Point Logarithm Operations with Analytical Error Bounds
+  venue: Asia and South Pacific Design Automation Conference (ASP-DAC)
+  publish-detail:
+  year: 2027
   remark: (accepted for publication)
 
 - authors:
@@ -27,14 +45,14 @@
     last-name: Lin
   - name: Yu-Chung
     last-name: Chen
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "A Modular and T-Gate Efficient Architecture for Quantum Leading-Zero/One Counter"
   venue: IEEE International Conference on Quantum Computing and Engineering (QCE)
-  publish-detail: 
+  publish-detail:
   year: 2026
   remark: (accepted for publication)
 
@@ -48,35 +66,35 @@
   - name: Shang-Wei
     last-name: Lin
   - name: Yi
-    last-name: Li 
+    last-name: Li
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "Shift-Left Requirements Verification: Integrating LLMs and Formal Methods for Automotive Systems"
   venue: Industry Day Track, International Symposium on Formal Methods (FM)
-  publish-detail: 
+  publish-detail:
   year: 2026
   remark: (accepted for publication)
 
 - authors:
   - name: Yupeng
     last-name: Cheng
-  - name: Zi Pong 
+  - name: Zi Pong
     last-name: Lim
-  - name: Sarthak Ketanbhai 
+  - name: Sarthak Ketanbhai
     last-name: Modi
   - name: Yon Shin
     last-name: Teo
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: LIN
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Towards Calibration Enhanced Network by Inverse Adversarial Attack
   venue: IEEE Conference on Artificial Intelligence (CAI)
-  publish-detail: 
+  publish-detail:
   year: 2026
   remark: (accepted for publication)
 
@@ -90,60 +108,60 @@
   - name: Yu-Chung
     last-name: Chen
   - name: Yean-Ru
-    last-name: Chen 
+    last-name: Chen
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: A Quantum SMT Solver for Bit-Vector Theory
   venue: International Conference on Quantum Communications, Networking, and Computing (QCNC)
-  publish-detail: 
+  publish-detail:
   year: 2026
   remark: (accepted for publication)
 
 - authors:
-  - name: Bozhi 
+  - name: Bozhi
     last-name: Wu
   - name: Chengjie
     last-name: Liu
-  - name: Zhiming  
+  - name: Zhiming
     last-name: Li
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "Enhancing Vulnerability Detection via Inter-procedural Semantic Completion"
   venue: The ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
-  publish-detail: 
+  publish-detail:
   year: 2025
   remark: (accepted for publication)
 
 - authors:
-  - name: Zhiming 
+  - name: Zhiming
     last-name: Li
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name: Yan 
+  - name: Yan
     last-name: Zheng
-  - name: Xu 
+  - name: Xu
     last-name: Liu
-  - name: Bozhi 
+  - name: Bozhi
     last-name: Wu
-  - name:  Tianlin 
+  - name:  Tianlin
     last-name: Li
-  - name:  Xiufeng 
+  - name:  Xiufeng
     last-name: Xu
-  - name:  Junzhe 
+  - name:  Junzhe
     last-name: Jiang
-  - name:  Yon Shin 
+  - name:  Yon Shin
     last-name: Teo
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name:   Yang 
+  - name:   Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -156,17 +174,17 @@
 
 
 - authors:
-  - name: Yupeng 
+  - name: Yupeng
     last-name: Cheng
-  - name: Zi Pong 
+  - name: Zi Pong
     last-name: Lim
-  - name: Sarthak Ketanbhai 
+  - name: Sarthak Ketanbhai
     last-name: Modi
-  - name: Yon Shin 
+  - name: Yon Shin
     last-name: Teo
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -179,21 +197,21 @@
 
 
 - authors:
-  - name: Zhiming 
+  - name: Zhiming
     last-name: Li
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name: Xiufeng 
+  - name: Xiufeng
     last-name: Xu
-  - name: Junzhe 
+  - name: Junzhe
     last-name: Jiang
-  - name: Xu 
+  - name: Xu
     last-name: Liu
-  - name:  Yon Shin 
+  - name:  Yon Shin
     last-name: Teo
-  - name: Shang-wei 
+  - name: Shang-wei
     last-name: Lin
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -206,101 +224,101 @@
 
 
 - authors:
-  - name: Shang-Wei  
+  - name: Shang-Wei
     last-name: Lin
-  - name: Tzu-Fan 
+  - name: Tzu-Fan
     last-name: Wang
   - name: Yean-Ru
     last-name: Chen
   - name: Zhe
     last-name: Hou
-  - name:  David 
+  - name:  David
     last-name: Sanán
-  - name: Yon Shin 
+  - name: Yon Shin
     last-name: Teo
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: A Parallel and Distributed Quantum SAT Solver Based on Entanglement and Teleportation
   venue: International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS)
-  publish-detail: 
+  publish-detail:
   year: 2024
   remark: (accepted for publication)
 
 
-- authors: 
+- authors:
   - name: Bozhi
     last-name: Wu
-  - name: Shangqing 
+  - name: Shangqing
     last-name: Liu
-  - name: Yang 
+  - name: Yang
     last-name: Xiao
-  - name: Zhiming 
+  - name: Zhiming
     last-name: Li
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  highlight-author: 
-    name: Shang-Wei 
+  highlight-author:
+    name: Shang-Wei
     last-name: Lin
   title: Learning Program Semantics for Vulnerability Detection via Vulnerability-specific Inter-procedural Slicing
   venue: ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
-  publish-detail: 
+  publish-detail:
   year: 2023
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name:  Yanran 
+  - name:  Yanran
     last-name: Li
-  - name:  Yon Shin 
+  - name:  Yon Shin
     last-name: Teo
-  - name:  Yan 
+  - name:  Yan
     last-name: Zheng
-  - name:  Zhexin 
+  - name:  Zhexin
     last-name: Liang
-  - name: Shang-Wei 
-    last-name: 
-  highlight-author: 
+  - name: Shang-Wei
+    last-name:
+  highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: An Automatic Test Plan Generation Approach for Automotive Software Testing
   venue: International Conference on Intelligent Software Methodologies, Tools, and Techniques (SOMET)
-  publish-detail: 
+  publish-detail:
   year: 2023
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Palina  
+  - name: Palina
     last-name: Tolmach
-  - name: Ye 
+  - name: Ye
     last-name: Liu
-  - name: Yi 
+  - name: Yi
     last-name: Li
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "SolSEE: A Source-Level Symbolic Execution Engine for Solidity"
   venue: ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
-  publish-detail: 
+  publish-detail:
   year: 2022
   remark:
 
 
 - authors:
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name: Yon Shin 
+  - name: Yon Shin
     last-name: Teo
-  - name:  Yan 
+  - name:  Yan
     last-name: Zheng
-  - name:  Yuxuan 
+  - name:  Yuxuan
     last-name: Toh
   - name: Shang-Wei
     last-name: Lin
@@ -309,36 +327,36 @@
     last-name: Lin
   title: A Holistic Automated Software Structure Exploration Framework for Testing
   venue: International Conference on Intelligent Software Methodologies, Tools, and Techniques (SOMET)
-  publish-detail: 
+  publish-detail:
   year: 2022
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Palina 
+  - name: Palina
     last-name: Tolmach
-  - name:  Yi 
+  - name:  Yi
     last-name: Li
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Property-Based Automated Repair of DeFi Protocols
   venue: IEEE/ACM International Conference on Automated Software Engineering (ASE)
-  publish-detail: 
+  publish-detail:
   year: 2022
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Ye 
+  - name: Ye
     last-name: Liu
-  - name:  Yi 
+  - name:  Yi
     last-name: Li
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Cyrille 
+  - name: Cyrille
     last-name: Artho
   highlight-author:
     name: Shang-Wei
@@ -351,13 +369,13 @@
 
 
 - authors:
-  - name: Xuan Bach 
+  - name: Xuan Bach
     last-name: Le
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: David 
+  - name: David
     last-name: Sanán
   highlight-author:
     name: Shang-Wei
@@ -370,19 +388,19 @@
 
 
 - authors:
-  - name: Yushi 
+  - name: Yushi
     last-name: Cao
-  - name:  Yan 
+  - name:  Yan
     last-name: Zheng
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Yon Shin 
+  - name: Yon Shin
     last-name: Teo
-  - name: Yuxuan 
+  - name: Yuxuan
     last-name: Toh
-  - name: Vinay Vishnumurthy 
+  - name: Vinay Vishnumurthy
     last-name: Adiga
   highlight-author:
     name: Shang-Wei
@@ -395,13 +413,13 @@
 
 
 - authors:
-  - name: Palina 
+  - name: Palina
     last-name: Tolmach
   - name:  Yi
     last-name: Li
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -413,139 +431,139 @@
   remark:
 
 - authors:
-  - name: Si-Han 
+  - name: Si-Han
     last-name: Chen
   - name:  Yu-Ting
     last-name:  Huang
-  - name: Yi-Chun 
+  - name: Yi-Chun
     last-name: Kao
-  - name:  Yean-Ru 
+  - name:  Yean-Ru
     last-name: Chen
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Chia-I 
+  - name: Chia-I
     last-name: Chen
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Hardware Trojan Design and Detection with Formal Verification to Deep Neural Network
   venue: The Design and Verification Conference (DVCon)
-  publish-detail: 
+  publish-detail:
   year: 2021
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Yupeng 
+  - name: Yupeng
     last-name: Cheng
-  - name:  Xingxing 
+  - name:  Xingxing
     last-name: Wei
-  - name:  Huazhu 
+  - name:  Huazhu
     last-name: Fu
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Weisi 
+  - name: Weisi
     last-name: Lin
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Defense for Adversarial Videos by Self-adaptive JPEG Compression and Optical Texture
   venue: ACM International Conference on Multimedia in Asia (ACMMM-Asia)
-  publish-detail: 
+  publish-detail:
   year: 2020
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Xuan-Bach 
+  - name: Xuan-Bach
     last-name: Le
-  - name:  David 
+  - name:  David
     last-name: Sanán
-  - name:  Jun 
+  - name:  Jun
     last-name: Sun
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Automatic Verification of Multi-threaded Programs by Inference of Rely-Guarantee Specifications
   venue: International Conference on Engineering of Complex Computer Systems (ICECCS)
-  publish-detail: 
+  publish-detail:
   year: 2020
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Ruitao 
+  - name: Ruitao
     last-name: Feng
-  - name: Jing Qiang 
+  - name: Jing Qiang
     last-name: Lim
-  - name:  Sen 
+  - name:  Sen
     last-name: Chen
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "SeqMobile: An Efficient Sequence-Based Malware Detection System Using RNN on Mobile Devices"
   venue: International Conference on Engineering of Complex Computer Systems (ICECCS)
-  publish-detail: 
+  publish-detail:
   year: 2020
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Ye 
+  - name: Ye
     last-name: Liu
-  - name: Yi 
+  - name: Yi
     last-name: Li
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name:  Qiang 
+  - name:  Qiang
     last-name: Yan
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: "ModCon: A Model-Based Testing Platform for Smart Contracts"
   venue: ACM SIGSOFT Symposium on the Foundations of Software Engineering (FSE)
-  publish-detail: 
+  publish-detail:
   year: 2020
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Ye 
+  - name: Ye
     last-name: Liu
-  - name: Yi 
+  - name: Yi
     last-name: Li
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Rong 
+  - name: Rong
     last-name: Zhao
   highlight-author:
     name: Shang-Wei
     last-name: Lin
   title: Towards Automated Verification of Smart Contract Fairness
   venue: ACM SIGSOFT Symposium on the Foundations of Software Engineering (FSE)
-  publish-detail: 
+  publish-detail:
   year: 2020
   remark: (accepted for publication)
 
 
 - authors:
-  - name: Jiao 
+  - name: Jiao
     last-name: Jiao
-  - name:  Shuanglong 
+  - name:  Shuanglong
     last-name: Kan
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name:  David 
+  - name:  David
     last-name: Sanán
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Jun 
+  - name: Jun
     last-name: Sun
   highlight-author:
     name: Shang-Wei
@@ -558,11 +576,11 @@
 
 
 - authors:
-  - name: Jiao 
+  - name: Jiao
     last-name: Jiao
   - name:  Shang-Wei
     last-name: Lin
-  - name: Jun 
+  - name: Jun
     last-name: Sun
   highlight-author:
     name: Shang-Wei
@@ -575,11 +593,11 @@
 
 
 - authors:
-  - name: Ruitao 
+  - name: Ruitao
     last-name: Feng
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -592,17 +610,17 @@
 
 
 - authors:
-  - name: Ruitao 
+  - name: Ruitao
     last-name: Feng
-  - name:  Sen 
+  - name:  Sen
     last-name: Chen
-  - name:  Xiaofei 
+  - name:  Xiaofei
     last-name: Xie
-  - name:  Lei 
+  - name:  Lei
     last-name: Ma
-  - name: Guozhu 
+  - name: Guozhu
     last-name: Meng
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
   - name: Shang-Wei
     last-name: Lin
@@ -617,21 +635,21 @@
 
 
 - authors:
-  - name: Haijun 
+  - name: Haijun
     last-name: Wang
-  - name:  Xiaofei 
+  - name:  Xiaofei
     last-name: Xie
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name:  Yun 
+  - name:  Yun
     last-name: Lin
-  - name: Yuekang 
+  - name: Yuekang
     last-name: Li
-  - name:  Shengchao 
+  - name:  Shengchao
     last-name: Qin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name:   Ting 
+  - name:   Ting
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -644,17 +662,17 @@
 
 
 - authors:
-  - name: Ruitao 
+  - name: Ruitao
     last-name: Feng
   - name: Guozhu
     last-name: Meng
-  - name:  Xiaofei 
+  - name:  Xiaofei
     last-name: Xie
-  - name:  Ting 
+  - name:  Ting
     last-name: Su
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -667,15 +685,15 @@
 
 
 - authors:
-  - name: Haijun 
+  - name: Haijun
     last-name: Wang
-  - name:  Yi 
+  - name:  Yi
     last-name: Li
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name:  Lei 
-    last-name: Ma 
-  - name: Yang 
+  - name:  Lei
+    last-name: Ma
+  - name: Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -688,17 +706,17 @@
 
 
 - authors:
-  - name: Sa 
+  - name: Sa
     last-name: Gao
-  - name:  Chunyang 
+  - name:  Chunyang
     last-name: Chen
-  - name:  Zhenchang 
+  - name:  Zhenchang
     last-name: Xing
-  - name:  Yukun 
+  - name:  Yukun
     last-name: Ma
-  - name: Wen 
+  - name: Wen
     last-name: Song
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -711,19 +729,19 @@
 
 
 - authors:
-  - name: Fuyuan 
+  - name: Fuyuan
     last-name: Zhang
-  - name:  Yongwang 
+  - name:  Yongwang
     last-name: Zhao
-  - name:  David 
+  - name:  David
     last-name: Sanán
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Alwen 
+  - name: Alwen
     last-name: Tiu
-  - name:   Shang-Wei 
+  - name:   Shang-Wei
     last-name: Lin
-  - name:  Jun 
+  - name:  Jun
     last-name: Sun
   highlight-author:
     name: Shang-Wei
@@ -736,13 +754,13 @@
 
 
 - authors:
-  - name: Ki Yung 
+  - name: Ki Yung
     last-name: Ahn
-  - name:  Ross 
+  - name:  Ross
     last-name: Horne
-  - name:  Shang-Wei 
-    last-name: Lin 
-  - name: Alwen 
+  - name:  Shang-Wei
+    last-name: Lin
+  - name: Alwen
     last-name: Tiu
   highlight-author:
     name: Shang-Wei
@@ -755,15 +773,15 @@
 
 
 - authors:
-  - name: Sa 
+  - name: Sa
     last-name: Gao
-  - name:  Zhenchang 
+  - name:  Zhenchang
     last-name: Xing
-  - name:  Yukun 
+  - name:  Yukun
     last-name: Ma
-  - name:  Deheng 
+  - name:  Deheng
     last-name: Ye
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -772,21 +790,21 @@
   venue: International Conference on Engineering of Complex Computer Systems (ICECCS)
   publish-detail: pp. 90-99
   year: 2017
-  remark: 
+  remark:
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name:  Jun 
+  - name:  Jun
     last-name: Sun
-  - name:  Hao 
+  - name:  Hao
     last-name: Xiao
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: David 
+  - name: David
     last-name: Sanán
-  - name:  Henri 
+  - name:  Henri
     last-name: Hansen
   highlight-author:
     name: Shang-Wei
@@ -799,15 +817,15 @@
 
 
 - authors:
-  - name: Jiaying 
+  - name: Jiaying
     last-name: Li
-  - name:  Jun 
+  - name:  Jun
     last-name: Sun
-  - name:  Li 
+  - name:  Li
     last-name: Li
-  - name:  Quang Loc 
+  - name:  Quang Loc
     last-name: Le
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -820,17 +838,17 @@
 
 
 - authors:
-  - name: Yuekang 
+  - name: Yuekang
     last-name: Li
-  - name:  Bihuan 
+  - name:  Bihuan
     last-name: Chen
-  - name: Mahinthan 
+  - name: Mahinthan
     last-name: Chandramohan
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Alwen 
+  - name: Alwen
     last-name: Tiu
   highlight-author:
     name: Shang-Wei
@@ -843,17 +861,17 @@
 
 
 - authors:
-  - name: Xiaofei 
+  - name: Xiaofei
     last-name: Xie
-  - name:  Bihuan 
+  - name:  Bihuan
     last-name: Chen
-  - name:  Liang 
+  - name:  Liang
     last-name: Zou
   - name:  Shang-Wei
     last-name:  Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Xiaohong 
+  - name: Xiaohong
     last-name: Li
   highlight-author:
     name: Shang-Wei
@@ -864,11 +882,11 @@
   year: 2017
   remark:
 
- 
+
 - authors:
-  - name: Étienne 
-    last-name: André 
-  - name: Shang-Wei 
+  - name: Étienne
+    last-name: André
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -881,13 +899,13 @@
 
 
 - authors:
-  - name: Muhammad Ashad 
+  - name: Muhammad Ashad
     last-name: Kabir
-  - name:  Zhenchang 
+  - name:  Zhenchang
     last-name: Xing
-  - name:  Prakash 
+  - name:  Prakash
     last-name: Chandrasekaran
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -900,17 +918,17 @@
 
 
 - authors:
-  - name: Xuejiao 
+  - name: Xuejiao
     last-name: Zhao
-  - name:  Zhenchang 
+  - name:  Zhenchang
     last-name: Xing
-  - name:  Muhammad Ashad 
+  - name:  Muhammad Ashad
     last-name: Kabir
-  - name:  Naoya 
+  - name:  Naoya
     last-name: Sawada
-  - name: Jing 
+  - name: Jing
     last-name: Li
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -923,19 +941,19 @@
 
 
 - authors:
-  - name: Muhammad Ashad 
+  - name: Muhammad Ashad
     last-name: Kabir
-  - name:  Jun 
+  - name:  Jun
     last-name: Han
-  - name:  Alan W. 
+  - name:  Alan W.
     last-name: Colman
-  - name:  Naif R. 
+  - name:  Naif R.
     last-name: Aljohani
-  - name:  Mohammed 
+  - name:  Mohammed
     last-name: Basheri
-  - name:   Zhenchang 
+  - name:   Zhenchang
     last-name: Xing
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -948,15 +966,15 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name:  Jun 
+  - name:  Jun
     last-name: Sun
-  - name:  Truong Khanh 
+  - name:  Truong Khanh
     last-name: Nguyen
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
   highlight-author:
     name: Shang-Wei
@@ -969,15 +987,15 @@
 
 
 - authors:
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name:  Hao 
+  - name:  Hao
     last-name: Xiao
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Shengchao 
+  - name: Shengchao
     last-name: Qin
   highlight-author:
     name: Shang-Wei
@@ -990,15 +1008,15 @@
 
 
 - authors:
-  - name: Henri 
+  - name: Henri
     last-name: Hansen
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Truong Khanh 
+  - name: Truong Khanh
     last-name: Nguyen
-  - name: Jun 
+  - name: Jun
     last-name: Sun
   highlight-author:
     name: Shang-Wei
@@ -1011,10 +1029,10 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Pao-Ann 
-    last-name: Hsiung 
+  - name: Pao-Ann
+    last-name: Hsiung
   highlight-author:
     name: Shang-Wei
     last-name: Lin
@@ -1026,13 +1044,13 @@
 
 
 - authors:
-  - name: Hao 
+  - name: Hao
     last-name: Xiao
   - name:  Jun
     last-name:  Sun
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   - name: Chengnian
     last-name: Sun
@@ -1047,17 +1065,17 @@
 
 
 - authors:
-  - name: Kun 
+  - name: Kun
     last-name: Ji
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
-  - name:  Truong Khanh 
+  - name:  Truong Khanh
     last-name: Nguyen
   highlight-author:
     name: Shang-Wei
@@ -1070,15 +1088,15 @@
 
 
 - authors:
-  - name: Étienne 
+  - name: Étienne
     last-name: André
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -1091,14 +1109,14 @@
 
 
 - authors:
-  - name: Huiquan 
+  - name: Huiquan
     last-name: Zhu
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
-  - name: Bimlesh 
+  - name: Bimlesh
     last-name: Wadhwa
-  - name: Shang-Wei 
-    last-name: Lin 
+  - name: Shang-Wei
+    last-name: Lin
   highlight-author:
     name: Shang-Wei
     last-name: Lin
@@ -1110,15 +1128,15 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name:  Yang 
+  - name:  Yang
     last-name: Liu
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
   highlight-author:
     name: Shang-Wei
@@ -1131,15 +1149,15 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yang 
+  - name: Yang
     last-name: Liu
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
-  - name: Étienne 
+  - name: Étienne
     last-name: André
   highlight-author:
     name: Shang-Wei
@@ -1152,15 +1170,15 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Étienne 
+  - name: Étienne
     last-name: André
-  - name: Jin Song 
+  - name: Jin Song
     last-name: Dong
-  - name: Jun 
+  - name: Jun
     last-name: Sun
-  - name: Yang 
+  - name: Yang
     last-name: Liu
   highlight-author:
     name: Shang-Wei
@@ -1173,23 +1191,23 @@
 
 
 - authors:
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
-  - name: Jui-Lung 
+  - name: Jui-Lung
     last-name: Yao
-  - name: Chih-Hseng 
+  - name: Chih-Hseng
     last-name: Lin
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Chun-Hsian 
+  - name: Chun-Hsian
     last-name: Huang
-  - name:  Ya-Ping 
+  - name:  Ya-Ping
     last-name: Hu
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name:  Sao-Jie 
+  - name:  Sao-Jie
     last-name: Chen
-  - name: I-Hsin 
+  - name: I-Hsin
     last-name: Chou
   highlight-author:
     name: Shang-Wei
@@ -1202,29 +1220,29 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Chao-Sheng 
+  - name: Chao-Sheng
     last-name: Lin
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
-  - name: Chun-Hsien 
+  - name: Chun-Hsien
     last-name: Lu
-  - name:  Sheng-Ya 
+  - name:  Sheng-Ya
     last-name: Tong
   - name: Wan-Ting
     last-name:  Su
-  - name:  Chih-Hsiong 
+  - name:  Chih-Hsiong
     last-name: Shih
-  - name:  Chorng-Shiuh 
+  - name:  Chorng-Shiuh
     last-name: Koong
-  - name:  Nien-Lin 
+  - name:  Nien-Lin
     last-name: Hsueh
-  - name:  Chih-Hong 
+  - name:  Chih-Hong
     last-name: Chang
-  - name:  William C. 
+  - name:  William C.
     last-name: Chu
   highlight-author:
     name: Shang-Wei
@@ -1237,27 +1255,27 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
-  - name: Nien-Lin 
+  - name: Nien-Lin
     last-name: Hsueh
-  - name: Chih-Hong 
+  - name: Chih-Hong
     last-name: Chang
-  - name:  Chih-Hsiong 
+  - name:  Chih-Hsiong
     last-name: Shih
-  - name:  Chorng-Shiuh 
+  - name:  Chorng-Shiuh
     last-name: Koong
-  - name:  Chao-Sheng 
+  - name:  Chao-Sheng
     last-name: Lin
-  - name:  Chun-Hsien 
+  - name:  Chun-Hsien
     last-name: Lu
-  - name:  Sheng-Ya 
+  - name:  Sheng-Ya
     last-name: Tong
-  - name:  Wan-Ting 
+  - name:  Wan-Ting
     last-name: Su
   - name:  William C.
     last-name:  Chu
@@ -1272,9 +1290,9 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -1287,23 +1305,23 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Chin-Chieh 
+  - name: Chin-Chieh
     last-name: Hung
-  - name: Jih-Ming 
+  - name: Jih-Ming
     last-name: Fu
-  - name: Chao-Sheng 
+  - name: Chao-Sheng
     last-name: Lin
   - name:  Cheng-Chi
     last-name:  Chiang
-  - name:  Kuo-Cheng 
+  - name:  Kuo-Cheng
     last-name: Chiang
-  - name:  Chun-Hsien 
+  - name:  Chun-Hsien
     last-name: Lu
-  - name:  Pin-Hsien 
+  - name:  Pin-Hsien
     last-name: Lu
   highlight-author:
     name: Shang-Wei
@@ -1316,21 +1334,21 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
-  - name: Chun-Hsian 
+  - name: Chun-Hsian
     last-name: Huang
-  - name: Jia-Chen 
+  - name: Jia-Chen
     last-name: Yeh
-  - name:  Hong-Yu 
+  - name:  Hong-Yu
     last-name: Sun
-  - name: Chao-Sheng 
+  - name: Chao-Sheng
     last-name: Lin
-  - name: Hsiao-Win 
+  - name: Hsiao-Win
     last-name: Liao
   highlight-author:
     name: Shang-Wei
@@ -1343,13 +1361,13 @@
 
 
 - authors:
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Chun-Hsian 
+  - name: Chun-Hsian
     last-name: Huang
-  - name: Yean-Ru 
+  - name: Yean-Ru
     last-name: Chen
   highlight-author:
     name: Shang-Wei
@@ -1362,9 +1380,9 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -1377,9 +1395,9 @@
 
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name:  Shang-Wei 
+  - name:  Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
@@ -1391,9 +1409,9 @@
   remark:
 
 - authors:
-  - name: Pao-Ann 
+  - name: Pao-Ann
     last-name: Hsiung
-  - name: Shang-Wei 
+  - name: Shang-Wei
     last-name: Lin
   highlight-author:
     name: Shang-Wei
