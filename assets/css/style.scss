@@ -66,3 +66,45 @@
     width: 70%;
   }
 }
+
+// Scrollable list area inside the tabs of the Publication page.
+// The list scrolls inside the pane so the tab buttons and heading stay in view.
+.scroll-pane {
+  max-height: calc(100vh - 270px);
+  overflow-y: auto;
+  padding-right: 12px;
+}
+
+// WebKit/Blink: an always-visible thin scrollbar (macOS hides the default one).
+.scroll-pane::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-pane::-webkit-scrollbar-track {
+  background: var(--clr-code-bg);
+  border-radius: 4px;
+}
+
+.scroll-pane::-webkit-scrollbar-thumb {
+  background: var(--clr-kbd-border-bottom-and-shadow);
+  border-radius: 4px;
+}
+
+// Firefox has no ::-webkit-scrollbar, so it gets the standard properties.
+// (@supports selector() is not used: the Sass on GitHub Pages cannot parse it.)
+@-moz-document url-prefix() {
+  .scroll-pane {
+    scrollbar-width: thin;
+    scrollbar-color: var(--clr-kbd-border-bottom-and-shadow) var(--clr-code-bg);
+  }
+}
+
+// On paper and on narrow screens the list goes back to full length:
+// print needs every entry, and a nested scroll area is awkward on a phone.
+@media print, screen and (max-width: 720px) {
+  .scroll-pane {
+    max-height: none;
+    overflow-y: visible;
+    padding-right: 0;
+  }
+}
